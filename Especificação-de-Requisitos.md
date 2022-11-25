@@ -160,9 +160,9 @@ optar pela utilização de um SGBD embarcado, evitando assim que o usuário tenh
 necessidade de instalar e configurar o mesmo além da própria instalação da
 aplicação. </span><span style='mso-ansi-language:PT-BR'><o:p></o:p></span></p>
 
-<h4 style='margin-bottom:14.0pt'><span style='font-family:"Verdana",sans-serif;
+<h3 style='margin-bottom:14.0pt'><span style='font-family:"Verdana",sans-serif;
 mso-fareast-font-family:Verdana;mso-bidi-font-family:Verdana;mso-ansi-language:
-PT-BR'>3. RISCOS </span><span style='mso-ansi-language:PT-BR'><o:p></o:p></span></h4>
+PT-BR'>3. RISCOS </span><span style='mso-ansi-language:PT-BR'><o:p></o:p></span></h3>
 
 <h4 style='margin-bottom:14.0pt'><span style='font-family:"Verdana",sans-serif;
 mso-fareast-font-family:Verdana;mso-bidi-font-family:Verdana;mso-ansi-language:
@@ -1711,10 +1711,9 @@ font-family:"Verdana",sans-serif;mso-ansi-language:PT-BR'><o:p>&nbsp;</o:p></spa
 <p class=MsoNormal style='margin-bottom:14.0pt'><span style='font-size:10.0pt;
 font-family:"Verdana",sans-serif;mso-ansi-language:PT-BR'><o:p>&nbsp;</o:p></span></p>
 
-<p class=MsoNormal style='margin-bottom:14.0pt'><b><span style='mso-bidi-font-size:
-13.0pt;font-family:"Verdana",sans-serif;mso-fareast-font-family:Verdana;
-mso-bidi-font-family:Verdana;mso-ansi-language:PT-BR'>5. Requisitos
-Não-Funcionais<o:p></o:p></span></b></p>
+<h3 style='margin-bottom:14.0pt'><span style='font-family:"Verdana",sans-serif;
+mso-fareast-font-family:Verdana;mso-bidi-font-family:Verdana;mso-ansi-language:
+PT-BR'>5. Requisitos Não-Funcionais </span><span style='mso-ansi-language:PT-BR'><o:p></o:p></span></h3>
 
 <p class=MsoNormal style='margin-bottom:14.0pt'><span style='font-size:10.0pt;
 font-family:"Verdana",sans-serif;mso-ansi-language:PT-BR'>Este Sistema não
