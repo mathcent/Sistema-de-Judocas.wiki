@@ -1,0 +1,1259 @@
+<div class="clearfix container-xl px-3 px-md-4 px-lg-5 mt-4 page" id="wiki-wrapper">
+    <div class="d-flex flex-column flex-md-row gh-header">
+      <h1 class="flex-auto min-width-0 mb-2 mb-md-0 mr-0 mr-md-2 gh-header-title">Testes de Caso de Uso</h1>
+
+    </div>
+
+     <div id="wiki-content" class="mt-4">
+      <div data-view-component="true" class="Layout Layout--flowRow-until-md Layout--sidebarPosition-end Layout--sidebarPosition-flowRow-end">
+
+  <div data-view-component="true" class="Layout-main">          <div id="wiki-body" class="gollum-markdown-content">
+              <div class="markdown-body">
+
+
+<h3><a id="user-content-11-e1---adicionar-aluno" class="anchor" aria-hidden="true" href="#11-e1---adicionar-aluno"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>1. E1 - Adicionar Aluno</h3>
+<h4><a id="user-content-111-tabela-de-cenários" class="anchor" aria-hidden="true" href="#111-tabela-de-cenários"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>1.1. Tabela de Cenários</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="1">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-212-tabela-de-decisão" class="anchor" aria-hidden="true" href="#212-tabela-de-decisão"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>1.2. Tabela de Decisão</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th colspan="4">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+  </tr>
+  <tr>
+    <td>Dados do Aluno</td>
+    <td>Válidos</td>
+    <td>Inválidos</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Cadastrado</td>
+    <td>Erro: Dados inseridos são inválidos<br>Solicita correção.</td>
+    <td>Erro: faltando dados<br>Solicita preenchimento dos campos obrigatórios.</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-213-roteiro-de-teste" class="anchor" aria-hidden="true" href="#213-roteiro-de-teste"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>1.3. Roteiro de Teste</h4>
+<h5><a id="user-content-2131-cenário-01" class="anchor" aria-hidden="true" href="#2131-cenário-01"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>1.3.1. Cenário 01</h5>
+<ol>
+<li>Garantir que o aluno não esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados do aluno válidos:
+<ul>
+<li>Verificar se os campos estão vazios</li>
+<li>Inserir os dados</li>
+<li>Clicar no botão de "Confirmar cadastro"</li>
+</ul>
+</li>
+<li>Verificar se foi confirmado a filiação do Aluno e se foi fornecido o número de filiado.</li>
+</ol>
+<h3><a id="user-content-valores" class="anchor" aria-hidden="true" href="#valores"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Valores</h3>
+<table role="table">
+    <tbody><tr>
+        <th>Nome</th>
+        <th>CBJ</th>
+        <th>CPF</th>
+        <th>E-mail</th>
+        <th>Data-nascimento</th>
+        <th>RG</th>
+        <th>Orgão</th>
+        <th>Fone 1</th>
+        <th>Fone 2</th>
+    </tr>
+    <tr>
+        <td>Antonio</td>
+        <td>111</td>
+        <td>111.111.111-11</td>
+        <td>toni@hotmail.com</td>
+        <td>01/01/91</td>
+        <td>22.111.111-6</td>
+        <td>SSP</td>
+        <td>(11)4002-8922</td>
+        <td>94002-4002</td>
+    </tr>
+</tbody></table>
+1.3.2. Cenário 02
+<ol>
+<li>Garantir que o aluno não esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados do aluno inválidos:
+<ul>
+<li>Verificar se os campos estão vazios</li>
+<li>Inserir os dados</li>
+<li>Clicar no botão de "Confirmar cadastro"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado um erro solicitando dados válidos.</li>
+</ol>
+<h3><a id="user-content-valores-1" class="anchor" aria-hidden="true" href="#valores-1"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Valores</h3>
+<table role="table">
+    <tbody><tr>
+        <th>Nome</th>
+        <th>CBJ</th>
+        <th>CPF</th>
+        <th>E-mail</th>
+        <th>Data-nascimento</th>
+        <th>RG</th>
+        <th>Orgão</th>
+        <th>Fone 1</th>
+        <th>Fone 2</th>
+    </tr>
+    <tr>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+    </tr>
+</tbody></table>
+<h5><a id="user-content-2133-cenário-03" class="anchor" aria-hidden="true" href="#2133-cenário-03"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>1.3.3. Cenário 03</h5>
+<ol>
+<li>Garantir que o aluno não esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados obrigatórios do aluno incompletos:
+<ul>
+<li>Verificar se os campos estão vazios</li>
+<li>Inserir os dados</li>
+<li>Clicar no botão de "Confirmar cadastro"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios.</li>
+</ol>
+<h3><a id="user-content-valores-2" class="anchor" aria-hidden="true" href="#valores-2"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Valores</h3>
+<table role="table">
+    <tbody><tr>
+        <th>Nome</th>
+        <th>CBJ</th>
+        <th>CPF</th>
+        <th>E-mail</th>
+        <th>Data-nascimento</th>
+        <th>RG</th>
+        <th>Orgão</th>
+        <th>Fone 1</th>
+        <th>Fone 2</th>
+    </tr>
+    <tr>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>toni@hotmail.com</td>
+        <td>01/01/91</td>
+        <td>22.111.111-6</td>
+        <td>SSP</td>
+        <td>(11)4002-8922</td>
+        <td>94002-4002</td>
+    </tr>
+</tbody></table>
+<br>
+<hr>
+<br>
+<h3><a id="user-content-22-e2---atualizar-aluno" class="anchor" aria-hidden="true" href="#22-e2---atualizar-aluno"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>2. E2 - Atualizar Aluno</h3>
+<h4><a id="user-content-221-tabela-de-cenários" class="anchor" aria-hidden="true" href="#221-tabela-de-cenários"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>2.1. Tabela de Cenários</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 3.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 04</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-222-tabela-de-decisão" class="anchor" aria-hidden="true" href="#222-tabela-de-decisão"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>2.2. Tabela de Decisão</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th colspan="5">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+    <td>04</td>
+  </tr>
+  <tr>
+    <td>N° de Registro do Aluno</td>
+    <td>Informado</td>
+    <td>Não-informado</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+  </tr>
+  <tr>
+    <td>Dados do Aluno</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Atualizado</td>
+    <td>O secretário busca pelo aluno em uma lista.<br>Atualizado. <br>
+</td>
+    <td>Erro: Dados inseridos são inválidos<br>Solicita correção.</td>
+    <td>Erro: faltando dados<br>Solicita preenchimento dos campos obrigatórios.</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-223-roteiro-de-teste" class="anchor" aria-hidden="true" href="#223-roteiro-de-teste"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>2.3. Roteiro de Teste</h4>
+<h5><a id="user-content-2231-cenário-01" class="anchor" aria-hidden="true" href="#2231-cenário-01"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>2.3.1. Cenário 01</h5>
+<ol>
+<li>
+<p>Garantir que o aluno esteja cadastrado.</p>
+</li>
+<li>
+<p>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</p>
+</li>
+<li>
+<p>Executar o teste com dados do aluno válidos e N° de registro informado:</p>
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Inserir o N° de registro</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se o aluno procurado está correto</li>
+<li>Atualizar o aluno com os novos dados do aluno</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>
+<p>Verificar se foi confirmado a atualização dos dados do Aluno.</p>
+</li>
+</ol>
+<h5><a id="user-content-2232-cenário-02" class="anchor" aria-hidden="true" href="#2232-cenário-02"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>2.3.2. Cenário 02</h5>
+<ol>
+<li>
+<p>Garantir que o aluno esteja cadastrado.</p>
+</li>
+<li>
+<p>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</p>
+</li>
+<li>
+<p>Executar o teste com dados do aluno válidos e N° de registro não informado:</p>
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Informar os dados conhecidos do aluno</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se o aluno procurado está na lista</li>
+<li>Clicar no aluno procurado</li>
+<li>Atualizar o aluno com os novos dados do aluno</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>
+<p>Verificar se foi confirmado a atualização dos dados do Aluno.</p>
+</li>
+</ol>
+<h5><a id="user-content-2233-cenário-03" class="anchor" aria-hidden="true" href="#2233-cenário-03"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>2.3.3. Cenário 03</h5>
+<ol>
+<li>
+<p>Garantir que o aluno esteja cadastrado.</p>
+</li>
+<li>
+<p>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</p>
+</li>
+<li>
+<p>a) Executar o teste com dados do aluno inválidos e N° de registro informado:</p>
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Inserir o N° de registro</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se o aluno procurado está correto</li>
+<li>Atualizar o aluno com os novos dados do aluno</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>
+<p>b) Executar o teste com dados do aluno inválidos e N° de registro não informado:</p>
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Informar os dados conhecidos do aluno</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se o aluno procurado está na lista</li>
+<li>Clicar no aluno procurado</li>
+<li>Atualizar o aluno com os novos dados do aluno</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>
+<p>Verificar se foi retornado um erro solicitando dados válidos.</p>
+</li>
+</ol>
+<h5><a id="user-content-2234-cenário-04" class="anchor" aria-hidden="true" href="#2234-cenário-04"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>2.3.4. Cenário 04</h5>
+<ol>
+<li>
+<p>Garantir que o aluno esteja cadastrado.</p>
+</li>
+<li>
+<p>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</p>
+</li>
+<li>
+<p>a) Executar o teste com dados obrigatórios do aluno incompletos e N° de registro informado:</p>
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Inserir o N° de registro</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se o aluno procurado está correto</li>
+<li>Atualizar o aluno com os novos dados do aluno</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>
+<p>b) Executar o teste com dados obrigatórios do aluno incompletos e N° de registro não informado:</p>
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Informar os dados conhecidos do aluno</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se o aluno procurado está na lista</li>
+<li>Clicar no aluno procurado</li>
+<li>Atualizar o aluno com os novos dados do aluno</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>
+<p>Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios.</p>
+</li>
+</ol>
+<br>
+<hr>
+<br>
+<h3><a id="user-content-23-e4---buscar-aluno" class="anchor" aria-hidden="true" href="#23-e4---buscar-aluno"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>3. E4 - Buscar Aluno</h3>
+<h4><a id="user-content-231-tabela-de-cenários" class="anchor" aria-hidden="true" href="#231-tabela-de-cenários"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>3.1. Tabela de Cenários</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-232-tabela-de-decisão" class="anchor" aria-hidden="true" href="#232-tabela-de-decisão"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>3.2. Tabela de Decisão</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th colspan="3">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+  </tr>
+  <tr>
+    <td>Dados informados</td>
+    <td>Encontrados</td>
+    <td>Não encontrados</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Recebe uma lista de alunos.</td>
+    <td>Erro: Não foi encontrado nenhum aluno<br>O sistema retorna à tela de busca de alunos.</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-233-roteiro-de-teste" class="anchor" aria-hidden="true" href="#233-roteiro-de-teste"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>3.3. Roteiro de Teste</h4>
+<h5><a id="user-content-2331-cenário-01" class="anchor" aria-hidden="true" href="#2331-cenário-01"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>3.3.1. Cenário 01</h5>
+<ol>
+<li>Garantir que o aluno esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados do aluno válidos:
+<ul>
+<li>Verificar se os campos estão vazios</li>
+<li>Inserir os dados</li>
+<li>Clicar no botão de "Buscar"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado a lista dos possíveis alunos.</li>
+</ol>
+<h5><a id="user-content-2332-cenário-02" class="anchor" aria-hidden="true" href="#2332-cenário-02"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>3.3.2. Cenário 02</h5>
+<ol>
+<li>Garantir que o aluno não esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados do aluno não cadastrado:
+<ul>
+<li>Verificar se os campos estão vazios</li>
+<li>Inserir os dados</li>
+<li>Clicar no botão de "Buscar"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado uma mensagem de aluno não encontrado.</li>
+</ol>
+<br>
+<hr>
+<br>
+<h3><a id="user-content-24-e5---adicionar-professor" class="anchor" aria-hidden="true" href="#24-e5---adicionar-professor"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>4. E5 - Adicionar Professor</h3>
+<h4><a id="user-content-241-tabela-de-cenários" class="anchor" aria-hidden="true" href="#241-tabela-de-cenários"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>4.1. Tabela de Cenários</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-242-tabela-de-decisão" class="anchor" aria-hidden="true" href="#242-tabela-de-decisão"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>4.2. Tabela de Decisão</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th colspan="4">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+  </tr>
+  <tr>
+    <td>Dados do Professor</td>
+    <td>Válidos</td>
+    <td>Inválidos</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Cadastrado</td>
+    <td>Erro: Dados inseridos são inválidos<br>Solicita correção.</td>
+    <td>Erro: faltando dados<br>Solicita preenchimento dos campos obrigatórios.</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-243-roteiro-de-teste" class="anchor" aria-hidden="true" href="#243-roteiro-de-teste"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>4.3. Roteiro de Teste</h4>
+<h5><a id="user-content-2431-cenário-01" class="anchor" aria-hidden="true" href="#2431-cenário-01"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>4.3.1. Cenário 01</h5>
+<ol>
+<li>Garantir que o professor não esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados do professor válidos:
+<ul>
+<li>Verificar se os campos estão vazios</li>
+<li>Inserir os dados</li>
+<li>Clicar no botão de "Confirmar cadastro"</li>
+</ul>
+</li>
+<li>Verificar se foi confirmado a filiação do professor e se foi fornecido o número de filiado.</li>
+</ol>
+<h3><a id="user-content-valores-3" class="anchor" aria-hidden="true" href="#valores-3"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Valores</h3>
+<table role="table">
+    <tbody><tr>
+        <th>Nome</th>
+        <th>CBJ</th>
+        <th>CPF</th>
+        <th>E-mail</th>
+        <th>Data-nascimento</th>
+        <th>RG</th>
+        <th>Orgão</th>
+        <th>Fone 1</th>
+        <th>Fone 2</th>
+    </tr>
+    <tr>
+        <td>Antonio</td>
+        <td>111</td>
+        <td>111.111.111-11</td>
+        <td>toni@hotmail.com</td>
+        <td>01/01/91</td>
+        <td>22.111.111-6</td>
+        <td>SSP</td>
+        <td>(11)4002-8922</td>
+        <td>94002-4002</td>
+    </tr>
+</tbody></table>
+<h5><a id="user-content-2432-cenário-02" class="anchor" aria-hidden="true" href="#2432-cenário-02"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>4.3.2. Cenário 02</h5>
+<ol>
+<li>Garantir que o professor não esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados do professor inválidos:
+<ul>
+<li>Verificar se os campos estão vazios</li>
+<li>Inserir os dados</li>
+<li>Clicar no botão de "Confirmar cadastro"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado um erro solicitando dados válidos.</li>
+</ol>
+<h3><a id="user-content-valores-4" class="anchor" aria-hidden="true" href="#valores-4"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Valores</h3>
+<table role="table">
+    <tbody><tr>
+        <th>Nome</th>
+        <th>CBJ</th>
+        <th>CPF</th>
+        <th>E-mail</th>
+        <th>Data-nascimento</th>
+        <th>RG</th>
+        <th>Orgão</th>
+        <th>Fone 1</th>
+        <th>Fone 2</th>
+    </tr>
+    <tr>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+    </tr>
+</tbody></table>
+<h5><a id="user-content-2433-cenário-03" class="anchor" aria-hidden="true" href="#2433-cenário-03"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>4.3.3. Cenário 03</h5>
+<ol>
+<li>Garantir que o professor não esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados obrigatórios do professor incompletos:
+<ul>
+<li>Verificar se os campos estão vazios</li>
+<li>Inserir os dados</li>
+<li>Clicar no botão de "Confirmar cadastro"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios.</li>
+</ol>
+<h3><a id="user-content-valores-5" class="anchor" aria-hidden="true" href="#valores-5"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Valores</h3>
+<table role="table">
+    <tbody><tr>
+        <th>Nome</th>
+        <th>CBJ</th>
+        <th>CPF</th>
+        <th>E-mail</th>
+        <th>Data-nascimento</th>
+        <th>RG</th>
+        <th>Orgão</th>
+        <th>Fone 1</th>
+        <th>Fone 2</th>
+    </tr>
+    <tr>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>NULO</td>
+        <td>toni@hotmail.com</td>
+        <td>01/01/91</td>
+        <td>22.111.111-6</td>
+        <td>SSP</td>
+        <td>(11)4002-8922</td>
+        <td>94002-4002</td>
+    </tr>
+</tbody></table>
+<br>
+<hr>
+<br>
+<h3><a id="user-content-25-e6---atualizar-professor" class="anchor" aria-hidden="true" href="#25-e6---atualizar-professor"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>5. E6 - Atualizar Professor</h3>
+<h4><a id="user-content-251-tabela-de-cenários" class="anchor" aria-hidden="true" href="#251-tabela-de-cenários"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>5.1. Tabela de Cenários</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 3.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 04</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-252-tabela-de-decisão" class="anchor" aria-hidden="true" href="#252-tabela-de-decisão"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>5.2. Tabela de Decisão</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th colspan="5">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+    <td>04</td>
+  </tr>
+  <tr>
+    <td>N° de Registro do Professor</td>
+    <td>Informado</td>
+    <td>Não-informado</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+  </tr>
+  <tr>
+    <td>Dados do Professor</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Atualizado</td>
+    <td>O secretário busca pelo professor em uma lista.<br>Atualizado. <br>
+</td>
+    <td>Erro: Dados inseridos são inválidos<br>Solicita correção.</td>
+    <td>Erro: faltando dados<br>Solicita preenchimento dos campos obrigatórios.</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-253-roteiro-de-teste" class="anchor" aria-hidden="true" href="#253-roteiro-de-teste"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>5.3. Roteiro de Teste</h4>
+<h5><a id="user-content-2531-cenário-01" class="anchor" aria-hidden="true" href="#2531-cenário-01"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>5.3.1. Cenário 01</h5>
+<ol>
+<li>Garantir que o professor esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados do professor válidos e N° de registro informado:
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Inserir o N° de registro</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se o professor procurado está correto</li>
+<li>Atualizar o professor com os novos dados do professor</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>Verificar se foi confirmado a atualização dos dados do Professor.</li>
+</ol>
+<h5><a id="user-content-2532-cenário-02" class="anchor" aria-hidden="true" href="#2532-cenário-02"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>5.3.2. Cenário 02</h5>
+<ol>
+<li>Garantir que o professor esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados do professor válidos e N° de registro não informado:
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Informar os dados conhecidos do professor</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se o professor procurado está na lista</li>
+<li>Clicar no professor procurado</li>
+<li>Atualizar o professor com os novos dados do professor</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>Verificar se foi confirmado a atualização dos dados do Professor.</li>
+</ol>
+<h5><a id="user-content-2533-cenário-03" class="anchor" aria-hidden="true" href="#2533-cenário-03"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>5.3.3. Cenário 03</h5>
+<ol>
+<li>Garantir que o professor esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>a) Executar o teste com dados do professor inválidos e N° de registro informado:
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Inserir o N° de registro</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se o professor procurado está correto</li>
+<li>Atualizar o professor com os novos dados do professor</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>b) Executar o teste com dados do professor inválidos e N° de registro não informado:
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Informar os dados conhecidos do professor</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se o professor procurado está na lista</li>
+<li>Clicar no professor procurado</li>
+<li>Atualizar o professor com os novos dados do professor</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado um erro solicitando dados válidos.</li>
+</ol>
+<h5><a id="user-content-2534-cenário-04" class="anchor" aria-hidden="true" href="#2534-cenário-04"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>5.3.4. Cenário 04</h5>
+<ol>
+<li>Garantir que o professor esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>a) Executar o teste com dados obrigatórios do professor incompletos e N° de registro informado:
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Inserir o N° de registro</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se o professor procurado está correto</li>
+<li>Atualizar o professor com os novos dados do professor</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>b) Executar o teste com dados obrigatórios do professor incompletos e N° de registro não informado:
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Informar os dados conhecidos do aluno</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se o professor procurado está na lista</li>
+<li>Clicar no professor procurado</li>
+<li>Atualizar o professor com os novos dados do professor</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios.</li>
+</ol>
+<br>
+<hr>
+<br>
+<h3><a id="user-content-26-e8---buscar-professor" class="anchor" aria-hidden="true" href="#26-e8---buscar-professor"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>6. E8 - Buscar Professor</h3>
+<h4><a id="user-content-261-tabela-de-cenários" class="anchor" aria-hidden="true" href="#261-tabela-de-cenários"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>6.1. Tabela de Cenários</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-262-tabela-de-decisão" class="anchor" aria-hidden="true" href="#262-tabela-de-decisão"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>6.2. Tabela de Decisão</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th colspan="3">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+  </tr>
+  <tr>
+    <td>Dados informados</td>
+    <td>Encontrados</td>
+    <td>Não encontrados</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Recebe uma lista de professores.</td>
+    <td>Erro: Não foi encontrado nenhum aluno<br>O sistema retorna à tela de busca de professor.</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-263-roteiro-de-teste" class="anchor" aria-hidden="true" href="#263-roteiro-de-teste"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>6.3. Roteiro de Teste</h4>
+<h5><a id="user-content-2631-cenário-01" class="anchor" aria-hidden="true" href="#2631-cenário-01"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>6.3.1. Cenário 01</h5>
+<ol>
+<li>Garantir que o professor esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados do professor válidos:
+<ul>
+<li>Verificar se os campos estão vazios</li>
+<li>Inserir os dados</li>
+<li>Clicar no botão de "Buscar"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado a lista dos possíveis professores.</li>
+</ol>
+<h5><a id="user-content-2632-cenário-02" class="anchor" aria-hidden="true" href="#2632-cenário-02"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>6.3.2. Cenário 02</h5>
+<ol>
+<li>Garantir que o professor não esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados do professor não cadastrado:
+<ul>
+<li>Verificar se os campos estão vazios</li>
+<li>Inserir os dados</li>
+<li>Clicar no botão de "Buscar"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado uma mensagem de professor não encontrado.</li>
+</ol>
+<br>
+<hr>
+<br>
+<h3><a id="user-content-27-e9---adicionar-entidade" class="anchor" aria-hidden="true" href="#27-e9---adicionar-entidade"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>7. E9 - Adicionar Entidade</h3>
+<h4><a id="user-content-271-tabela-de-cenários" class="anchor" aria-hidden="true" href="#271-tabela-de-cenários"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>7.1. Tabela de Cenários</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 5.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 5.b</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-272-tabela-de-decisão" class="anchor" aria-hidden="true" href="#272-tabela-de-decisão"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>7.2. Tabela de Decisão</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th colspan="4">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+  </tr>
+  <tr>
+    <td>Dados da Entidade</td>
+    <td>Válidos</td>
+    <td>Inválidos</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Cadastrado</td>
+    <td>Erro: Dados inseridos são inválidos<br>O sistema solicita correção.</td>
+    <td>Erro: faltando dados<br>O sistema solicita preenchimento dos campos obrigatórios.</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-273-roteiro-de-teste" class="anchor" aria-hidden="true" href="#273-roteiro-de-teste"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>7.3. Roteiro de Teste</h4>
+<h5><a id="user-content-2731-cenário-01" class="anchor" aria-hidden="true" href="#2731-cenário-01"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>7.3.1. Cenário 01</h5>
+<ol>
+<li>Garantir que a entidade não esteja cadastrada.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados da entidade válidos:
+<ul>
+<li>Verificar se os campos estão vazios</li>
+<li>Inserir os dados</li>
+<li>Clicar no botão de "Confirmar cadastro"</li>
+</ul>
+</li>
+<li>Verificar se foi confirmado o cadastro da Entidade.</li>
+</ol>
+<h3><a id="user-content-valores-6" class="anchor" aria-hidden="true" href="#valores-6"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Valores</h3>
+        <table role="table">
+            <tbody><tr>
+                <th>Nome</th>
+                <th>CNPJ</th>
+                <th>Fone 1</th>
+                <th>Fone 2</th>
+                <th>Endereço</th>
+            </tr>
+            <tr>
+                <td>Calebe School</td>
+                <td>11.111.111/0001</td>
+                <td>(11)4002-8922</td>
+                <td>(22)4002-8922</td>
+                <td>Rua calebe o dono, 910, Centro, SP</td>
+        </tr>
+</tbody></table>
+<h5><a id="user-content-2732-cenário-02" class="anchor" aria-hidden="true" href="#2732-cenário-02"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>7.3.2. Cenário 02</h5>
+<ol>
+<li>Garantir que a entidade não esteja cadastrada.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados da entidade inválidos:
+<ul>
+<li>Verificar se os campos estão vazios</li>
+<li>Inserir os dados</li>
+<li>Clicar no botão de "Confirmar cadastro"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado um erro solicitando dados válidos.</li>
+</ol>
+<h3><a id="user-content-valores-7" class="anchor" aria-hidden="true" href="#valores-7"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Valores</h3>
+        <table role="table">
+            <tbody><tr>
+                <th>Nome</th>
+                <th>CNPJ</th>
+                <th>Fone 1</th>
+                <th>Fone 2</th>
+                <th>Endereço</th>
+            </tr>
+            <tr>
+                <td>Calebe Escolas</td>
+                <td>NULO</td>
+                <td>NULO</td>
+                <td>NULO</td>
+                <td>NULO</td>
+        </tr>
+</tbody></table>
+<h5><a id="user-content-2733-cenário-03" class="anchor" aria-hidden="true" href="#2733-cenário-03"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>7.3.3. Cenário 03</h5>
+<ol>
+<li>Garantir que a entidade não esteja cadastrada.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados obrigatórios da entidade incompletos:
+<ul>
+<li>Verificar se os campos estão vazios</li>
+<li>Inserir os dados</li>
+<li>Clicar no botão de "Confirmar cadastro"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios .</li>
+</ol>
+<h3><a id="user-content-valores-8" class="anchor" aria-hidden="true" href="#valores-8"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Valores</h3>
+        <table role="table">
+            <tbody><tr>
+                <th>Nome</th>
+                <th>CNPJ</th>
+                <th>Fone 1</th>
+                <th>Fone 2</th>
+                <th>Endereço</th>
+            </tr>
+            <tr>
+                <td>NULO</td>
+                <td>NULO</td>
+                <td>NULO</td>
+                <td>NULO</td>
+                <td>NULO</td>
+        </tr>
+</tbody></table>
+<br>
+<hr>
+<br>
+<h3><a id="user-content-28-e10---atualizar-entidade" class="anchor" aria-hidden="true" href="#28-e10---atualizar-entidade"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>8. E10 - Atualizar Entidade</h3>
+<h4><a id="user-content-281-tabela-de-cenários" class="anchor" aria-hidden="true" href="#281-tabela-de-cenários"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>8.1. Tabela de Cenários</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-282-tabela-de-decisão" class="anchor" aria-hidden="true" href="#282-tabela-de-decisão"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>8.2. Tabela de Decisão</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th colspan="5">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+    <td>04</td>
+  </tr>
+  <tr>
+    <td>N° de Registro da Entidade</td>
+    <td>Informado</td>
+    <td>Não-informado</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+  </tr>
+  <tr>
+    <td>Dados da Entidade</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Atualizada</td>
+    <td>O secretário busca pela entidade em uma lista.<br>Atualizada. <br>
+</td>
+    <td>Erro: Dados inseridos são inválidos<br>O sistema solicita correção.</td>
+    <td>Erro: faltando dados<br>O sistema solicita preenchimento dos campos obrigatórios.</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-283-roteiro-de-teste" class="anchor" aria-hidden="true" href="#283-roteiro-de-teste"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>8.3. Roteiro de Teste</h4>
+<h5><a id="user-content-2831-cenário-01" class="anchor" aria-hidden="true" href="#2831-cenário-01"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>8.3.1. Cenário 01</h5>
+<ol>
+<li>Garantir que a entidade esteja cadastrada.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados da entidade válidos e N° de registro informado:
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Inserir o N° de registro</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se a entidade  procurada está correta</li>
+<li>Atualizar a entidade com os novos dados da entidade</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>Verificar se foi confirmado a atualização dos dados da Entidade .</li>
+</ol>
+<h5><a id="user-content-2832-cenário-02" class="anchor" aria-hidden="true" href="#2832-cenário-02"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>8.3.2. Cenário 02</h5>
+<ol>
+<li>Garantir que a entidade esteja cadastrada.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados da entidade válidos e N° de registro não informado:
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Informar os dados conhecidos da entidade</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se a entidade procurada está na lista</li>
+<li>Clicar na entidade procurada</li>
+<li>Atualizar a entidade com os novos dados da entidade</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>Verificar se foi confirmado a atualização dos dados da Entidade.</li>
+</ol>
+<h5><a id="user-content-2833-cenário-03" class="anchor" aria-hidden="true" href="#2833-cenário-03"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>8.3.3. Cenário 03</h5>
+<ol>
+<li>Garantir que a entidade esteja cadastrada.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>a) Executar o teste com dados do professor inválidos e N° de registro informado:
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Inserir o N° de registro</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se a entidade  procurada está correta</li>
+<li>Atualizar a entidade com os novos dados da entidade</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>b) Executar o teste com dados do professor inválidos e N° de registro não informado:
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Informar os dados conhecidos da entidade</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se a entidade procurada está na lista</li>
+<li>Clicar na entidade procurada</li>
+<li>Atualizar a entidade com os novos dados da entidade</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado um erro solicitando dados válidos.</li>
+</ol>
+<h5><a id="user-content-2834-cenário-04" class="anchor" aria-hidden="true" href="#2834-cenário-04"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>8.3.4. Cenário 04</h5>
+<ol>
+<li>Garantir que a entidade esteja cadastrada.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>a) Executar o teste com dados obrigatórios da entidade incompletos e N° de registro informado:
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Inserir o N° de registro</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se a entidade procurada está correta</li>
+<li>Atualizar a entidade com os novos dados da entidade</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>b) Executar o teste com dados obrigatórios da entidade incompletos e N° de registro não informado:
+<ul>
+<li>Verificar se o campo de N° de registro está vazio</li>
+<li>Informar os dados conhecidos da entidade</li>
+<li>Clicar no botão de "Buscar"</li>
+<li>Verificar se a entidade procurada está na lista</li>
+<li>Clicar na entidade procurada</li>
+<li>Atualizar a entidade com os novos dados da entidade</li>
+<li>Clicar em "Atualizar Dados"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios.</li>
+</ol>
+<br>
+<hr>
+<br>
+<h3><a id="user-content-29-e12---buscar-entidade" class="anchor" aria-hidden="true" href="#29-e12---buscar-entidade"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>9. E12 - Buscar Entidade</h3>
+<h4><a id="user-content-291-tabela-de-cenários" class="anchor" aria-hidden="true" href="#291-tabela-de-cenários"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>9.1. Tabela de Cenários</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 3.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 04</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-292-tabela-de-decisão" class="anchor" aria-hidden="true" href="#292-tabela-de-decisão"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>9.2. Tabela de Decisão</h4>
+<table role="table">
+<thead>
+  <tr>
+    <th colspan="3">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+  </tr>
+  <tr>
+    <td>Dados informados</td>
+    <td>Encontrados</td>
+    <td>Não encontrados</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Recebe uma lista de entidades.</td>
+    <td>Erro: Não foi encontrada nenhuma entidade<br>O sistema retorna à tela de busca de entidades.</td>
+  </tr>
+</tbody>
+</table>
+<h4><a id="user-content-293-roteiro-de-teste" class="anchor" aria-hidden="true" href="#293-roteiro-de-teste"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>9.3. Roteiro de Teste</h4>
+<h5><a id="user-content-2931-cenário-01" class="anchor" aria-hidden="true" href="#2931-cenário-01"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>9.3.1. Cenário 01</h5>
+<ol>
+<li>Garantir que a entidade esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados da entidade válidos:
+<ul>
+<li>Verificar se os campos estão vazios</li>
+<li>Inserir os dados</li>
+<li>Clicar no botão de "Buscar"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado a lista das possíveis entidades.</li>
+</ol>
+<h5><a id="user-content-2932-cenário-02" class="anchor" aria-hidden="true" href="#2932-cenário-02"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>9.3.2. Cenário 02</h5>
+<ol>
+<li>Garantir que a entidade não esteja cadastrado.</li>
+<li>Utilizando o sistema de teste, especificar a pasta em que será executado o caso de teste.</li>
+<li>Executar o teste com dados da entidades não cadastrado:
+<ul>
+<li>Verificar se os campos estão vazios</li>
+<li>Inserir os dados</li>
+<li>Clicar no botão de "Buscar"</li>
+</ul>
+</li>
+<li>Verificar se foi retornado uma mensagem de entidade não encontrada.</li>
+</ol>
+
+              </div>
+
+          </div>
+</div>
+</div>    </div>
+  </div>
