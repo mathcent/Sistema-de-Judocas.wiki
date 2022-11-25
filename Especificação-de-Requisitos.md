@@ -946,11 +946,15 @@ Verdana;mso-ansi-language:PT-BR'>4.2.2 Ator: Professor<o:p></o:p></span></b></p>
 <p class=MsoNormal><span style='font-size:10.0pt;mso-bidi-font-size:12.0pt;
 font-family:"Verdana",sans-serif;mso-fareast-font-family:Verdana;mso-bidi-font-family:
 Verdana;mso-ansi-language:PT-BR'><o:p>&nbsp;</o:p></span></p>
-<h4 style='margin-bottom:14.0pt'><span style='font-family:"Verdana",sans-serif;
-mso-fareast-font-family:Verdana;mso-bidi-font-family:Verdana;mso-ansi-language:
-PT-BR'>Esta pessoa não irá interagir diretamente com o sistema. É responsável
-por informar os dados para que o Secretário possa cadastrá-lo no sistema e
-receber a carteira assim gerada.</span><span style='mso-ansi-language:PT-BR'><o:p></o:p></span></h4>
+
+
+<p class=MsoNormal style='margin-bottom:14.0pt'><span style='font-size:10.0pt;
+mso-bidi-font-size:12.0pt;font-family:"Verdana",sans-serif;mso-fareast-font-family:
+Verdana;mso-bidi-font-family:Verdana;mso-ansi-language:PT-BR'>Esta pessoa não irá 
+interagir diretamente com o sistema. É responsável por informar os dados para que 
+o Secretário possa cadastrá-lo no sistema ereceber a carteira assim gerada.</span><span
+style='mso-ansi-language:PT-BR'><o:p></o:p></span></p>
+
 
 <p class=MsoNormal><b><span style='font-size:10.0pt;mso-bidi-font-size:14.0pt;
 font-family:"Verdana",sans-serif;mso-fareast-font-family:Verdana;mso-bidi-font-family:
@@ -960,11 +964,13 @@ Verdana;mso-ansi-language:PT-BR'>4.2.3 Ator: Aluno<o:p></o:p></span></b></p>
 font-family:"Verdana",sans-serif;mso-fareast-font-family:Verdana;mso-bidi-font-family:
 Verdana;mso-ansi-language:PT-BR'><o:p>&nbsp;</o:p></span></p>
 
-<h4 style='margin-bottom:14.0pt'><span style='font-family:"Verdana",sans-serif;
-mso-fareast-font-family:Verdana;mso-bidi-font-family:Verdana;mso-ansi-language:
-PT-BR'>Esta pessoa não irá interagir diretamente com o sistema. É responsável
-por informar os dados para que o Secretário possa cadastrá-lo no sistema e
-receber a carteira assim gerada.</span><span style='mso-ansi-language:PT-BR'><o:p></o:p></span></h4>
+
+<p class=MsoNormal style='margin-bottom:14.0pt'><span style='font-size:10.0pt;
+mso-bidi-font-size:12.0pt;font-family:"Verdana",sans-serif;mso-fareast-font-family:
+Verdana;mso-bidi-font-family:Verdana;mso-ansi-language:PT-BR'>Esta pessoa não irá 
+interagir diretamente com o sistema. É responsável por informar os dados para que 
+o Secretário possa cadastrá-lo no sistema ereceber a carteira assim gerada.</span><span
+style='mso-ansi-language:PT-BR'><o:p></o:p></span></p>
 
 <h4 style='margin-bottom:14.0pt'><span lang=EN-US style='font-family:"Verdana",sans-serif;
 mso-fareast-font-family:Verdana;mso-bidi-font-family:Verdana'>4.3 Casos de Uso</span><span
