@@ -8,7 +8,7 @@
 
 ![Diagrama de Domínio](https://user-images.githubusercontent.com/57419426/203901798-195635eb-efcc-4524-b1c1-1ce4fea39cdf.png)
 
-## 3. Diagrama de Clases de Domínio
+## 3. Diagrama de Clases 
 
 ![Diagrama de Classes Expandido](https://user-images.githubusercontent.com/57419426/203901655-109df3e2-58aa-4ef7-a6d5-845f2ae1282e.png)
 
