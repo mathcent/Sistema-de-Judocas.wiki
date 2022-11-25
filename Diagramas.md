@@ -1,5 +1,3 @@
-# Diagramas
-
 ## 1. Diagrama Entidade Relacionamento
 
 ![Diagrama de Entidade Relaionamento](https://user-images.githubusercontent.com/57419426/203901468-d7763bae-efde-4929-9aa8-bf05e4e3e81e.png)
