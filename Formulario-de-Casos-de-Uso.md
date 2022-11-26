@@ -63,71 +63,13 @@
 </tbody>
 </table>
 
-<table>
-<tbody>
-<tr class="odd">
-<td>Caso de Uso</td>
-<td>E2 - Buscar Aluno</td>
-</tr>
-<tr class="odd">
-<td><p>Descrição</p></td>
-<td><p>Pesquisa por alunos cadastrados no sistema</p></td>
-</tr>
-</tr>
-<tr class="even">
-<td>Ator(es)</td>
-<td>Primário: Secretário</td>
-</tr>
-<tr class="odd">
-<td>Prioridade</td>
-<td>Alta</td>
-</tr>
-<tr class="even">
-<td>Risco</td>
-<td>Baixo</td>
-</tr>
-<tr class="odd">
-<td>Pre-condições / Suposições</td>
-<td><p>1. Já existem alunos cadastrados no sistema;</p>
-<p>2. O secretário já sabe qual aluno vai buscar e algumas dados sobre ele;</p>
-<p>3. O secretário está com o sistema iniciado na tela principal.</p></td>
-</tr>
-<tr class="even">
-<td>Trigger</td>
-<td>O Secretário necessecita dos dados de um aluno; Atualização de aluno;</td>
-</tr>
-<tr class="odd">
-<td>Fluxo de Eventos</td>
-<td><p>1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema;</p>
-<p>2. O Sistema exibe a tela de busca de alunos;</p>
-<p>3. O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno;</p>
-<p>4. O Secretário seleciona a opção “Buscar”;</p>
-<p>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando.</p></td>
-</tr>
-<tr class="even">
-<td>Fluxo Alternativo</td>
-<td><p>4.a O Sistema não encontrou nenhum Aluno com os dados informados</p>
-<p>4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos;</p>
-<p>4.a.2 Retorna para o passo 2.</p></td>
-</tr>
-<tr class="odd">
-<td>Pós-condições</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Requisitos não-funcionais relacionados</td>
-<td><p>E1-1. Performance</p></td>
-</tr>
-</tbody>
-</table>
-
 <br><br>
 
 <table>
 <tbody>
 <tr class="odd">
 <td>Caso de Uso</td>
-<td>E3 – Atualizar Aluno</td>
+<td>E2 – Atualizar Aluno</td>
 </tr>
 <tr class="odd">
 <td><p>Descrição</p></td>
@@ -190,6 +132,66 @@
 <td>Requisitos não-funcionais relacionados</td>
 <td><p>E1-1. Usabilidade</p>
 <p>E1-2. Confiabilidade</p></td>
+</tr>
+</tbody>
+</table>
+
+<br><br>
+
+<table>
+<tbody>
+<tr class="odd">
+<td>Caso de Uso</td>
+<td>E3 - Buscar Aluno</td>
+</tr>
+<tr class="odd">
+<td><p>Descrição</p></td>
+<td><p>Pesquisa por alunos cadastrados no sistema</p></td>
+</tr>
+</tr>
+<tr class="even">
+<td>Ator(es)</td>
+<td>Primário: Secretário</td>
+</tr>
+<tr class="odd">
+<td>Prioridade</td>
+<td>Alta</td>
+</tr>
+<tr class="even">
+<td>Risco</td>
+<td>Baixo</td>
+</tr>
+<tr class="odd">
+<td>Pre-condições / Suposições</td>
+<td><p>1. Já existem alunos cadastrados no sistema;</p>
+<p>2. O secretário já sabe qual aluno vai buscar e algumas dados sobre ele;</p>
+<p>3. O secretário está com o sistema iniciado na tela principal.</p></td>
+</tr>
+<tr class="even">
+<td>Trigger</td>
+<td>O Secretário necessecita dos dados de um aluno; Atualização de aluno;</td>
+</tr>
+<tr class="odd">
+<td>Fluxo de Eventos</td>
+<td><p>1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema;</p>
+<p>2. O Sistema exibe a tela de busca de alunos;</p>
+<p>3. O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno;</p>
+<p>4. O Secretário seleciona a opção “Buscar”;</p>
+<p>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando.</p></td>
+</tr>
+<tr class="even">
+<td>Fluxo Alternativo</td>
+<td><p>4.a O Sistema não encontrou nenhum Aluno com os dados informados</p>
+<p>4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos;</p>
+<p>4.a.2 Retorna para o passo 2.</p></td>
+</tr>
+<tr class="odd">
+<td>Pós-condições</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Requisitos não-funcionais relacionados</td>
+<td><p>E1-1. Performance</p></td>
 </tr>
 </tbody>
 </table>
@@ -272,70 +274,12 @@
 
 <br><br>
 
-<table>
-<tbody>
-<tr class="odd">
-<td>Caso de Uso</td>
-<td>E5 - Buscar Professor</td>
-</tr>
-<tr class="odd">
-<td>Descrição</td>
-<td>Pesquisa por professores cadastrados no sistema</td>
-</tr>
-<tr class="even">
-<td>Ator(es)</td>
-<td>Primário: Secretário</td>
-</tr>
-<tr class="odd">
-<td>Prioridade</td>
-<td>Alta</td>
-</tr>
-<tr class="even">
-<td>Risco</td>
-<td>Baixo</td>
-</tr>
-<tr class="odd">
-<td>Pre-condições / Suposições</td>
-<td><p>1. Já existem professores cadastrados no sistema;</p>
-<p>2. O secretário já sabe qual professor vai buscar e algumas dados sobre ele;</p>
-<p>3. O secretário está com o sistema iniciado na tela principal.</p></td>
-</tr>
-<tr class="even">
-<td>Trigger</td>
-<td>O Secretário necessecita dos dados de um professor; Atualização de professor;</td>
-</tr>
-<tr class="odd">
-<td>Fluxo de Eventos</td>
-<td><p>1. O Secretário seleciona a opção “Pesquisar Professor” no sistema;</p>
-<p>2. O Sistema exibe a tela de busca de professores;</p>
-<p>3. O Secretário fornece ao sistema os dados que ele já sabe sobre o professor;</p>
-<p>4. O Secretário seleciona a opção “Buscar”;</p>
-<p>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando.</p></td>
-</tr>
-<tr class="even">
-<td>Fluxo Alternativo</td>
-<td><p>4.a O Sistema não encontrou nenhum Professor com os dados informados</p>
-<p>4.a.1 O Sistema informa que nenhum professor foi encontrado com os dados fornecidos;</p>
-<p>4.a.2 Retorna para o passo 2.</p></td>
-</tr>
-<tr class="odd">
-<td>Pós-condições</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Requisitos não-funcionais relacionados</td>
-<td><p>E1-1. Performance</p></td>
-</tr>
-</tbody>
-</table>
-
-<br><br>
 
 <table>
 <tbody>
 <tr class="odd">
 <td>Caso de Uso</td>
-<td>E6 – Atualizar Professor</td>
+<td>E5 – Atualizar Professor</td>
 </tr>
 <tr class="odd">
 <td>Descrição</td>
@@ -407,6 +351,65 @@
 <tbody>
 <tr class="odd">
 <td>Caso de Uso</td>
+<td>E6 - Buscar Professor</td>
+</tr>
+<tr class="odd">
+<td>Descrição</td>
+<td>Pesquisa por professores cadastrados no sistema</td>
+</tr>
+<tr class="even">
+<td>Ator(es)</td>
+<td>Primário: Secretário</td>
+</tr>
+<tr class="odd">
+<td>Prioridade</td>
+<td>Alta</td>
+</tr>
+<tr class="even">
+<td>Risco</td>
+<td>Baixo</td>
+</tr>
+<tr class="odd">
+<td>Pre-condições / Suposições</td>
+<td><p>1. Já existem professores cadastrados no sistema;</p>
+<p>2. O secretário já sabe qual professor vai buscar e algumas dados sobre ele;</p>
+<p>3. O secretário está com o sistema iniciado na tela principal.</p></td>
+</tr>
+<tr class="even">
+<td>Trigger</td>
+<td>O Secretário necessecita dos dados de um professor; Atualização de professor;</td>
+</tr>
+<tr class="odd">
+<td>Fluxo de Eventos</td>
+<td><p>1. O Secretário seleciona a opção “Pesquisar Professor” no sistema;</p>
+<p>2. O Sistema exibe a tela de busca de professores;</p>
+<p>3. O Secretário fornece ao sistema os dados que ele já sabe sobre o professor;</p>
+<p>4. O Secretário seleciona a opção “Buscar”;</p>
+<p>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando.</p></td>
+</tr>
+<tr class="even">
+<td>Fluxo Alternativo</td>
+<td><p>4.a O Sistema não encontrou nenhum Professor com os dados informados</p>
+<p>4.a.1 O Sistema informa que nenhum professor foi encontrado com os dados fornecidos;</p>
+<p>4.a.2 Retorna para o passo 2.</p></td>
+</tr>
+<tr class="odd">
+<td>Pós-condições</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Requisitos não-funcionais relacionados</td>
+<td><p>E1-1. Performance</p></td>
+</tr>
+</tbody>
+</table>
+
+<br><br>
+
+<table>
+<tbody>
+<tr class="odd">
+<td>Caso de Uso</td>
 <td>E7 - Adicionar Entidade</td>
 </tr>
 <tr class="odd">
@@ -465,70 +468,12 @@
 
 <br><br>
 
-<table>
-<tbody>
-<tr class="odd">
-<td>Caso de Uso</td>
-<td>E8 - Buscar Entidade</td>
-</tr>
-<tr class="odd">
-<td>Descrição</td>
-<td>Pesquisa por entidades cadastradas no sistema</td>
-</tr>
-<tr class="even">
-<td>Ator(es)</td>
-<td>Primário: Secretário</td>
-</tr>
-<tr class="odd">
-<td>Prioridade</td>
-<td>Alta</td>
-</tr>
-<tr class="even">
-<td>Risco</td>
-<td>Baixo</td>
-</tr>
-<tr class="odd">
-<td>Pre-condições / Suposições</td>
-<td><p>1. Já existem entidades cadastradas no sistema;</p>
-<p>2. O secretário já sabe qual entidade vai buscar e algumas dados sobre ela;</p>
-<p>3. O secretário está com o sistema iniciado na tela principal.</p></td>
-</tr>
-<tr class="even">
-<td>Trigger</td>
-<td>O Secretário necessecita dos dados de um entidade; Atualização de entidade;</td>
-</tr>
-<tr class="odd">
-<td>Fluxo de Eventos</td>
-<td><p>1. O Secretário seleciona a opção “Pesquisar Entidades” no sistema;</p>
-<p>2. O Sistema exibe a tela de busca de entidades;</p>
-<p>3. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade;</p>
-<p>4. O Secretário seleciona a opção “Buscar”;</p>
-<p>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidadees que o Secretário estava procurando.</p></td>
-</tr>
-<tr class="even">
-<td>Fluxo Alternativo</td>
-<td><p>4.a O Sistema não encontrou nenhuma Entidade com os dados informados</p>
-<p>4.a.1 O Sistema informa que nenhuma Entidade foi encontrada com os dados fornecidos;</p>
-<p>4.a.2 Retorna para o passo 2.</p></td>
-</tr>
-<tr class="odd">
-<td>Pós-condições</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Requisitos não-funcionais relacionados</td>
-<td><p>E1-1. Performance</p></td>
-</tr>
-</tbody>
-</table>
-
-<br><br>
 
 <table>
 <tbody>
 <tr class="odd">
 <td>Caso de Uso</td>
-<td>E9 – Atualizar Entidade</td>
+<td>E8 – Atualizar Entidade</td>
 </tr>
 <tr class="odd">
 <td>Descrição</td>
@@ -588,6 +533,65 @@
 <td>Requisitos não-funcionais relacionados</td>
 <td><p>E1-1. Usabilidade</p>
 <p>E1-2. Integridade de Dados</p></td>
+</tr>
+</tbody>
+</table>
+
+<br><br>
+
+<table>
+<tbody>
+<tr class="odd">
+<td>Caso de Uso</td>
+<td>E9 - Buscar Entidade</td>
+</tr>
+<tr class="odd">
+<td>Descrição</td>
+<td>Pesquisa por entidades cadastradas no sistema</td>
+</tr>
+<tr class="even">
+<td>Ator(es)</td>
+<td>Primário: Secretário</td>
+</tr>
+<tr class="odd">
+<td>Prioridade</td>
+<td>Alta</td>
+</tr>
+<tr class="even">
+<td>Risco</td>
+<td>Baixo</td>
+</tr>
+<tr class="odd">
+<td>Pre-condições / Suposições</td>
+<td><p>1. Já existem entidades cadastradas no sistema;</p>
+<p>2. O secretário já sabe qual entidade vai buscar e algumas dados sobre ela;</p>
+<p>3. O secretário está com o sistema iniciado na tela principal.</p></td>
+</tr>
+<tr class="even">
+<td>Trigger</td>
+<td>O Secretário necessecita dos dados de um entidade; Atualização de entidade;</td>
+</tr>
+<tr class="odd">
+<td>Fluxo de Eventos</td>
+<td><p>1. O Secretário seleciona a opção “Pesquisar Entidades” no sistema;</p>
+<p>2. O Sistema exibe a tela de busca de entidades;</p>
+<p>3. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade;</p>
+<p>4. O Secretário seleciona a opção “Buscar”;</p>
+<p>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidadees que o Secretário estava procurando.</p></td>
+</tr>
+<tr class="even">
+<td>Fluxo Alternativo</td>
+<td><p>4.a O Sistema não encontrou nenhuma Entidade com os dados informados</p>
+<p>4.a.1 O Sistema informa que nenhuma Entidade foi encontrada com os dados fornecidos;</p>
+<p>4.a.2 Retorna para o passo 2.</p></td>
+</tr>
+<tr class="odd">
+<td>Pós-condições</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Requisitos não-funcionais relacionados</td>
+<td><p>E1-1. Performance</p></td>
 </tr>
 </tbody>
 </table>
